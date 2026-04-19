@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>the exam</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+	<nav class="navbar">
+		<div class="logo">
+			<img src="logo.png" alt="logo" id="logo-img">
+			<span>AL-AMeer<small>we care your car</small></span>
+		</div>
+		<ul class="nav-links">
+			<li><a href="#">home</a></li>
+			<li><a href="#">service</a></li>
+			<li><a href="#">gallery</a></li>
+			<li><a href="#">contact</a></li>
+			<li><button class="Sign-in">sign in</button></li>
+		</ul>
+	</nav>
+</header>
+
+<section class="hero">
+	<div class="hero-content">
+		<h1>best car services in the town</h1>
+		<button id="show-more-btn" onclick="hideButton()">show more</button>
+	</div>
+	<div class="Hero-Image"> <img src="bluecar.png" alt="car" id="main-car-img" onmouseover="changeHeroImage()">
+	  </div>
+</section>
+
+<section class="services">
+	<h2> our services</h2>
+	<div class="services-grid">
+		<div class="service-card">
+			<img src="InteriorWashing.png" alt="washing">
+			<h3>interiorwashing</h3>
+			<button class="book-btn" onclick="decreaseAppointment(this)">Book Now</button>
+			<p> <span class="count">3</span> appointment available</p>
+		</div>
+		<div class="service-card">
+			<img src="BrakeReparing .png" alt="reparing">
+			<h3>BrakeReparing</h3>
+			<button class="book-btn" onclick="decreaseAppointment(this)">Book Now</button>
+			<p> <span class="count">3</span> appointment available</p>
+		</div>
+		<div class="service-card">
+			<img src="ExteriorWashing.png" alt="exterion">
+			<h3>Exterior Washing</h3>
+			<button class="book-btn" onclick="decreaseAppointment(this)">Book Now</button>
+			<p> <span class="count">3</span> appointment available</p>
+		</div>
+		<div class="service-card">
+			<img src="OilChanging.png" alt="oilchanging">
+			<h3>Oil changing</h3>
+			<button class="book-btn" onclick="decreaseAppointment(this)">Book Now</button>
+			<p> <span class="count">3</span> appointment available</p>
+		</div>
+		<div class="service-card">
+			<img src="SeatsWashing.png" alt="seatwashing">
+			<h3>Seat washing</h3>
+			<button class="book-btn" onclick="decreaseAppointment(this)">Book Now</button>
+			<p> <span class="count">3</span> appointment available</p>
+		</div>
+
+		<div class="service-card">
+			<img src="VacuumCleaning.png" alt="vacuumCleaning">
+			<h3>Vacuum cleaning</h3>
+			<button class="book-btn" onclick="decreaseAppointment(this)">Book Now</button>
+			<p> <span class="count">3</span> appointment available</p>
+		</div>
+
+	</div>
+</section>
+
+
+<section class="Testimonial">
+	<h2> what our clients say</h2>
+	<div class="testimonial-box" id="Testimonial-container">
+		<img src="client.png" alt="client" id="client-img">
+		<p id="Testimonial-text"> my experience at the car wash was disappointing , the cleaning was superficial, and some spots remained on the car even adter the was, the staff were not friendly and seemed uninterested in providing good service, the prices were high compared to the quality of service i received, i dont think i will come back here or recommend your car wash </p>
+		<button class="read-more" onclick="changeTestimonial()">read more</button> 
+	</div>
+</section>
+
+<script src ="script.js"></script>
+</body>
+</html>	

@@ -1,0 +1,91 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 10px 5%;
+	border-bottom: 1px solid #ddd;
+}
+
+.nav-links {
+	display: flex;
+	list-style: none;
+	gap: 20px;
+}
+
+.Sign-in {
+	background-color: #0056b3;
+	color: white;
+	padding: 5px 15px;
+	cursor: pointer;
+	border: none;
+}
+
+.hero {
+	display: flex;
+	background-color: #a2d2ff;
+	padding: 50px 5%;
+	align-items: center;
+}
+
+
+.hero-content {
+	width: 50%;
+}
+.hero-image {
+	width: 50%;
+}
+
+.hero-image img {width: 50%;
+border-radius: 10px;}
+
+
+#show-more-btn {
+	background-color: #0056b3;
+	color: white;
+	padding: 10px 20px;
+	margin-top: 20px;
+	cursor: pointer;
+}
+.services-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+	padding: 20px;
+}
+
+.service-card {
+	border: 1px solid #ccc;
+	padding: 10px;
+	text-align: center;
+}
+.service-card img {
+	width: 100px;
+}
+
+.book-btn {
+	background-color: #0056b3;
+	color: white;
+	padding: 5px 10px;
+	cursor: pointer;
+}
+
+.testimonial-box {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	border: 2px solid #0056b3;
+	padding: 20px;
+}
+
+.testimonial-box img {
+	width: 100px;
+	height: 100px;
+	border-radius: 50%;
+}
